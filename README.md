@@ -5,6 +5,8 @@
 | Package | [![Latest PyPI Version](https://img.shields.io/pypi/v/pyospackage-eriver90.svg)]([https://pypi.org/project/pyospackage-eriver90/](https://test.pypi.org/project/pyospackage_eriver90/)) [![Supported Python Versions](https://img.shields.io/pypi/pyversions/pyospackage-eriver90.svg)](https://pypi.org/project/pyospackage-eriver90/)  |
 | Meta   | [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md) |
 
+Test Version PyPi Link https://test.pypi.org/project/pyospackage_eriver90/
+
 *TODO: the above badges that indicate python version and package version will only work if your package is on PyPI.
 If you don't plan to publish to PyPI, you can remove them.*
 
